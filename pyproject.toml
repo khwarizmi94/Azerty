@@ -1,0 +1,13 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta:__legacy__"
+
+[project]
+name = "azerty"
+version = "0.1.0"
+description = "Local-first personal media inventory and verified restore tools"
+requires-python = ">=3.11"
+
+[project.scripts]
+azerty = "azerty.cli:main"
+
