@@ -1,0 +1,2 @@
+# Instructions for coding agents
+Read docs/SPEC.md before coding. Work on a separate branch. Start with a local-first vertical slice and synthetic fixtures only. Never commit personal media, exports, credentials or keys. No unofficial Snapchat login or scraping. No paid provisioning or deployment without approval. Verify provider terms, licenses and dependencies. Keep storage replaceable. Run tests and report exact results and limitations. Never delete originals.
